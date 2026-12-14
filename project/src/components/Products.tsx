@@ -52,6 +52,9 @@ function ProductCard({
           loading="lazy"
           className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-110"
         />
+
+       
+
         <div className="absolute inset-0 bg-gradient-to-t from-plum-800 via-plum-700/45 to-plum-700/10" />
 
         {/* waving fabric texture, tinted per product, waving on hover */}
@@ -96,6 +99,7 @@ function ProductCard({
           </a>
         </div>
       </div>
+      
     </motion.div>
   );
 }

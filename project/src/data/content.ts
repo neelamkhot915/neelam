@@ -7,12 +7,12 @@ export const company = {
   state: 'Gujarat, India',
   looms: 96,
   // PLACEHOLDERS — replace with real details before going live
-  phone: '+91 00000 00000',
-  phoneHref: 'tel:+910000000000',
-  whatsapp: '910000000000',
+  phone: '+91 8653289670',
+  phoneHref: 'tel:+918653289670',
+  whatsapp: '918653289670',
   email: 'info@rambhakttex.com',
-  address: 'Rambhakt Tex, Sachin, Surat, Gujarat, India',
-  mapEmbed: 'https://www.google.com/maps?q=Sachin,+Surat,+Gujarat&output=embed',
+  address: 'Plot No. D-19/15, Hojiwala Industrial Estate, Road No. 13/A, Vanz, Surat,Gujarat',
+  mapEmbed: "https://www.google.com/maps?q=Plot+No.+D-19%2F15%2C+Hojiwala+Industrial+Estate%2C+Road+No.+13%2FA%2C+Vanz%2C+Surat%2C+Gujarat&output=embed",
 };
 
 export const navLinks = [
@@ -32,40 +32,89 @@ export const ribbonItems = [
 ] as const;
 
 // Each product card gets its own accent colour from the brand set.
+
 export const products = [
   {
-    title: 'Saree',
-    detail: 'Fabric woven for saree houses — from everyday weaves to festive drapes.',
+    title: 'Saree Fabrics',
+    detail:
+      'Beautifully woven saree fabrics designed for traditional collections, everyday wear and festive creations.',
     accent: '#E6196E',
     image:
-      'https://images.pexels.com/photos/8229218/pexels-photo-8229218.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
-    alt: 'Saree fabric rolls woven on waterjet looms (placeholder image)',
+      'image1.png',
+    alt: 'Saree collection and saree fabrics',
   },
   {
-    title: 'Dress Material',
-    detail: 'Consistent greigh fabric trusted by dress material manufacturers.',
+    title: 'Dress Materials',
+    detail:
+      'Quality dress materials featuring versatile fabrics for elegant ethnic wear and designer outfits.',
     accent: '#00897B',
     image:
-      'https://images.pexels.com/photos/5504775/pexels-photo-5504775.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
-    alt: 'Colourful dress material fabric rolls (placeholder image)',
+      '/image2.png',
+    alt: 'Colourful dress materials and ethnic fabrics',
   },
   {
-    title: 'Shirting',
-    detail: 'Clean, even shirting fabric with a smooth waterjet finish.',
+    title: 'Bridal Lehenga',
+    detail:
+      'Rich bridal lehenga fabrics and designs crafted for wedding collections and special occasions.',
     accent: '#FFA41B',
     image:
-      'https://images.pexels.com/photos/11098224/pexels-photo-11098224.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
-    alt: 'White shirting cotton fabric texture (placeholder image)',
+      '/image3.png',
+    alt: 'Bridal lehenga fabric and wedding wear',
   },
   {
-    title: 'Garment Fabrics',
-    detail: 'Versatile garment fabrics ready for stitching and processing.',
+    title: 'Bollywood Replica',
+    detail:
+      'Fashion-inspired replica designs for statement ethnic wear, occasion collections and contemporary styles.',
     accent: '#FF5A4E',
     image:
-      'https://images.pexels.com/photos/4621659/pexels-photo-4621659.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
-    alt: 'Garment fabric in a stitching workshop (placeholder image)',
+      '/image4.png',
+    alt: 'Bollywood-inspired replica fashion designs',
   },
+
+  {
+    title: 'Cotton Shirts',
+    detail:
+      'Premium cotton shirts offering comfort, breathability and versatile styles for everyday and formal wear.',
+    accent: '#D6A65D',
+    image:
+      'image5.png',
+    alt: 'Cotton shirt collection',
+  },
+  {
+    title: 'Printed Shirts',
+    detail:
+      'Trendy printed shirts featuring attractive patterns, colours and designs for casual and party wear.',
+    accent: '#E88A9B',
+    image:
+      'image6.png',
+    alt: 'Printed shirts collection',
+  },
+  {
+    title: 'T-Shirts',
+    detail:
+      'Comfortable and stylish T-shirts available in versatile designs for everyday casual wear.',
+    accent: '#7DBFC0',
+    image:
+      'image7.png',
+    alt: 'T-shirt collection',
+  },
+  {
+  title: "Men's Kurtas",
+  detail:
+    'Elegant and stylish mens kurtas designed for festive occasions, weddings and traditional wear.',
+  accent: '#B9A0E8',
+  image:
+    'image8.png',
+  alt: "Men's kurta collection",
+},
+  
+    
+  
+  
+ 
+  
 ] as const;
+
 
 export const processSteps = [
   {
